@@ -2,6 +2,8 @@
 
 A smart home controller in Arabic and English, built with Flutter. Switching language flips the whole layout, the digits and the sliders.
 
+**[Try the live demo](https://momagdy75.github.io/bayt-smart-home/)** in your browser. Nothing to install.
+
 <img src="docs/arabic.png" width="280" alt="Bayt in Arabic, laid out right to left"> <img src="docs/english.png" width="280" alt="Bayt in English, laid out left to right">
 
 The devices are simulated, so you can try everything without hardware. Raise the living room temperature above 28° and watch the air conditioner and shutter react.
